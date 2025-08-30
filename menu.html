@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delicious Bites — Menu</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="menu">
+
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><span class="logo-mark">DB</span> Delicious Bites</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+      <div id="navMenu" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-outline-light position-relative" href="menu.html">
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="subpage-hero" style="background-image:url('https://media.istockphoto.com/id/2153043133/photo/friendly-bar-interaction-between-diverse-patrons-and-waitress.jpg?s=2048x2048&w=is&k=20&c=mrBANgezY-BCzkRKVmr01g3zOu4jfL8lvQ0jJKW2oFY=');">
+    <div class="overlay"></div>
+    <div class="container">
+      <h1 class="display-6 fw-bold">Our Menu</h1>
+      <p class="lead">Pick your favorites from Starters, Main Course, Desserts & Drinks.</p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+
+      <!-- Category Tabs -->
+      <ul class="nav nav-pills justify-content-center mb-4 gap-2" id="menuTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="starters-tab" data-bs-toggle="pill" data-bs-target="#starters" type="button">Starters</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="maincourse-tab" data-bs-toggle="pill" data-bs-target="#main-course" type="button">Main Course</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="desserts-tab" data-bs-toggle="pill" data-bs-target="#desserts" type="button">Desserts</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="drinks-tab" data-bs-toggle="pill" data-bs-target="#drinks" type="button">Drinks</button>
+        </li>
+      </ul>
+
+      <div class="tab-content">
+
+        <!-- Starters -->
+        <div class="tab-pane fade show active" id="starters">
+          <h2 class="section-title">Starters</h2>
+          <div class="row g-4">
+            <!-- 1 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/2230708691/photo/fried-spring-rolls-and-sweet-and-sour-sauce-on-wooden-table.jpg?s=2048x2048&w=is&k=20&c=KclAdAWJCJZOeor_ZAo_sJCy4JBewzyL6yaeAapHjzU=" class="card-img-top" alt="Crispy Spring Rolls">
+                <div class="card-body">
+                  <h5 class="card-title">Crispy Spring Rolls</h5>
+                  <p class="card-text small text-secondary">Veggie stuffed, golden fried.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 599</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Crispy Spring Rolls" data-price="599">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 2 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/1648305832/photo/tomato-soup-vegan-dish-on-white.jpg?s=2048x2048&w=is&k=20&c=u_52CSD4ybxmItPOd_A7iifXyzL-mjiRV6QWX_5FVJk=" class="card-img-top" alt="Tomato Basil Soup">
+                <div class="card-body">
+                  <h5 class="card-title">Tomato Basil Soup</h5>
+                  <p class="card-text small text-secondary">Creamy, tangy, comforting.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 450</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Tomato Basil Soup" data-price="450">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/1202134079/photo/grilled-mushroom-toast-with-parsley-lemon-and-parmesan-cheese-on-wooden-board-healthy-vegan.jpg?s=2048x2048&w=is&k=20&c=Is7UZe7Bocd5n-ZxcerqTLVuNS4shxzmBgMppfW0ANs=" class="card-img-top" alt="Garlic Bruschetta">
+                <div class="card-body">
+                  <h5 class="card-title">Garlic Bruschetta</h5>
+                  <p class="card-text small text-secondary">Toasted baguette, fresh tomatoes.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 650</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Garlic Bruschetta" data-price="650">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 4 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/532607409/photo/chicken-wings.jpg?s=2048x2048&w=is&k=20&c=reKeV9Kwkz3oO0mke6h4oKPKJaxiWr8LRqLykft2Txc=" class="card-img-top" alt="Spicy Chicken Wings">
+                <div class="card-body">
+                  <h5 class="card-title">Spicy Chicken Wings</h5>
+                  <p class="card-text small text-secondary">House hot sauce glaze.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 999</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Spicy Chicken Wings" data-price="999">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main Course -->
+        <div class="tab-pane fade" id="main-course">
+          <h2 class="section-title">Main Course</h2>
+          <div class="row g-4">
+            <!-- 1 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/184946701/photo/pizza.jpg?s=2048x2048&w=is&k=20&c=8OBQa24pfg30tPlnhq4fCzhdaNlcHn-vRDpTHo4H3bA=" class="card-img-top" alt="Margherita Pizza">
+                <div class="card-body">
+                  <h5 class="card-title">Margherita Pizza</h5>
+                  <p class="card-text small text-secondary">Tomato, mozzarella, basil.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 999</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Margherita Pizza" data-price="999">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 2 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/972852490/photo/bbq-sirloin-steaks-with-fresh-thyme.jpg?s=612x612&w=0&k=20&c=QQE7LQ3oMe77XL1pV-BjwyylJhOb9NPPh_w3VNlM3ls=" class="card-img-top" alt="Grilled Steak">
+                <div class="card-body">
+                  <h5 class="card-title">Grilled Steak</h5>
+                  <p class="card-text small text-secondary">Seared to perfection, herb butter.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 1450</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Grilled Steak" data-price="1450">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://thefoodcharlatan.com/wp-content/uploads/2020/08/Homemade-Chicken-Fettuccine-Alfredo-10-1024x1536.jpg" class="card-img-top" alt="Chicken Alfredo">
+                <div class="card-body">
+                  <h5 class="card-title">Chicken Alfredo</h5>
+                  <p class="card-text small text-secondary">Silky cream sauce, parmesan.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 950</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Chicken Alfredo" data-price="950">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 4 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/1376132506/photo/lacquered-salmon.jpg?s=612x612&w=0&k=20&c=Q46U-Ogf4OZm8QHOcDw_pZvx57iFTZU9K97ZkLKIWA8=" class="card-img-top" alt="Fish ">
+                <div class="card-body">
+                  <h5 class="card-title">Fish </h5>
+                  <p class="card-text small text-secondary">Citrus glaze, roasted veggies.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 1340</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Fish" data-price="1340">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="tab-pane fade" id="desserts">
+          <h2 class="section-title">Desserts</h2>
+          <div class="row g-4">
+            <!-- 1 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+             <img src="https://www.whitakerschocolates.com/cdn/shop/articles/20250325120225-how-20to-20make-20chocolate-20molten-20lava-20cake-20in-20the-20microwave_720x720.png?v=1742905295" class="card-img-top" alt="Molten Lava Cake">
+            <div class="card-body">
+              <h5 class="card-title">Molten Lava Cake</h5>
+              <p class="card-text small text-secondary">Warm, gooey center with vanilla ice-cream.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <span class="price">Rs 1599</span>
+                <button class="btn btn-sm btn-primary add-to-cart" data-name="Molten Lava Cake" data-price="1599">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 2 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/157586474/photo/vanilla-ice-cream-and-walnut-brownie.jpg?s=2048x2048&w=is&k=20&c=eAl63McDkDJFjDIWWtKnjg6nKBw8eFjFh8ax8dTchvY=" class="card-img-top" alt="Brownie Sundae">
+                <div class="card-body">
+                  <h5 class="card-title">Brownie Sundae</h5>
+                  <p class="card-text small text-secondary">Warm brownie, ice-cream, fudge.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 620</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Brownie Sundae" data-price="620">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/483394069/photo/tiramisu-dessert.jpg?s=612x612&w=0&k=20&c=7eXuN2qkRvzKKX1IM-t_t63K0lApwV79Ai3670kBubw=" class="card-img-top" alt="Tiramisu">
+                <div class="card-body">
+                  <h5 class="card-title">Tiramisu</h5>
+                  <p class="card-text small text-secondary">Coffee-soaked layers, mascarpone.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 680</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Tiramisu" data-price="680">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 4 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/480165092/photo/ice-cream-cone-with-three-different-scoops-of-ice-cream.jpg?s=612x612&w=0&k=20&c=POBbTy3ntEVDn_dOlPWGCQW3KPOzXUhxm2ZBx4uVaYY=" class="card-img-top" alt="Triple Scoop">
+                <div class="card-body">
+                  <h5 class="card-title">Triple Scoop</h5>
+                  <p class="card-text small text-secondary">Vanilla, chocolate, strawberry.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 490</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Triple Scoop" data-price="490">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="tab-pane fade" id="drinks">
+          <h2 class="section-title">Drinks</h2>
+          <div class="row g-4">
+            <!-- 1 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/183138035/photo/cup-of-latte-coffee-and-spoon-on-gray-counter.jpg?s=612x612&w=0&k=20&c=Iht-hG2bzxiZgpjao6RELKAbw4oG7ujS2wQNkiM2rqU=" class="card-img-top" alt="Caffe Latte">
+                <div class="card-body">
+                  <h5 class="card-title">Caffe Latte</h5>
+                  <p class="card-text small text-secondary">Smooth espresso with milk.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 450</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Caffe Latte" data-price="450">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 2 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/1323890695/photo/pink-grapefruit-and-rosemary-gin-cocktail-is-served-in-a-prepared-gin-glasses.jpg?s=612x612&w=0&k=20&c=WItooyAnP4jsuzmBrGNClWrJcIEA2TevABIpuG-ZhPw=" class="card-img-top" alt="Citrus Cooler">
+                <div class="card-body">
+                  <h5 class="card-title">Citrus Cooler</h5>
+                  <p class="card-text small text-secondary">Orange, lemon & mint.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 350</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Citrus Cooler" data-price="350">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/1717179222/photo/cup-of-mint-tea.jpg?s=612x612&w=0&k=20&c=vAGKiSh9k70TR2n-Cn4VZHkYC1EQK_NM0NqqUiFDTNQ=" class="card-img-top" alt="Mint Tea">
+                <div class="card-body">
+                  <h5 class="card-title">Mint Tea</h5>
+                  <p class="card-text small text-secondary">Light & refreshing.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 250</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Mint Tea" data-price="250">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 4 -->
+            <div class="col-6 col-md-3">
+              <div class="card h-100 dish-card">
+                <img src="https://media.istockphoto.com/id/1150000171/photo/mango-smoothie-in-a-bottle-with-slices-of-mango-fruit.jpg?s=612x612&w=0&k=20&c=p1R497U-zaSDICs6wNOjS7AoWdMAzmtzb7h9CdKcWBc=" class="card-img-top" alt="Mango Smoothie">
+                <div class="card-body">
+                  <h5 class="card-title">Mango Smoothie</h5>
+                  <p class="card-text small text-secondary">Creamy & sweet mango blend.</p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="price">Rs 390</span>
+                    <button class="btn btn-sm btn-primary add-to-cart" data-name="Mango Smoothie" data-price="390">Add</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- /tab-content -->
+    </div>
+  </main>
+
+  <footer class="footer py-5">
+    <div class="container d-flex justify-content-between align-items-center">
+      <p class="mb-0 small text-secondary">© 2025 Delicious Bites</p>
+      <a href="#" class="btn btn-outline-light scroll-to-top"><i class="bi bi-arrow-up me-2"></i>Top</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
